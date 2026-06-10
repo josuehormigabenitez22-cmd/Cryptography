@@ -1,0 +1,21 @@
+[workspace]
+name = "cryptography"
+version = "0.1.0"
+description = "Tools for cryptography"
+authors = ["Josué H.B. <josue.hormigabenitez.22@gmail.com>"]
+
+channels = ["conda-forge"]
+platforms = ["win-64"]
+
+[dependencies]
+python = ">=3.10,<3.13"
+
+[pypi-dependencies]
+pytest = "*"
+
+[tasks]
+test = "pytest src/tests/ -v"
+test-stop = "pytest src/tests/ -v -x"
+
+[tool.pytest.ini_options]
+pythonpath = ["src/I2OSP"]
