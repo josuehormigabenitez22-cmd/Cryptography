@@ -16,8 +16,8 @@ Librería de primitivas criptográficas implementadas desde cero en Python, sigu
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/cryptography.git
-cd cryptography
+git clone https://github.com/josuehormigabenitez22-cmd/Cryptography.git
+cd Cryptography
 ```
 
 ### 2. Instalar el entorno con Pixi
